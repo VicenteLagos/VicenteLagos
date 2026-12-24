@@ -24,8 +24,6 @@ Estudiante de segundo año de Ingeniería en Informática, desde Chile 🇨🇱.
 
 <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,visualstudio,vscode,linux,windows,arduino" alt="MySQL, Firebase, Git, GitHub, Visual Studio, VS Code, Linux, Windows, Arduino" />
 
-**Patrones de diseño:** Singleton · Factory Method · Prototype · Adapter · Bridge · Strategy · Observer · DAO
-
 ## 📊 Estadísticas
 
 <div align="center">
